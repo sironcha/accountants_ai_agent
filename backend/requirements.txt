@@ -1,0 +1,26 @@
+# Shared dependencies
+python-dotenv
+
+# Backend-specific
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+openai
+pydantic
+
+# RAG and Vector Database
+faiss-cpu
+sentence-transformers
+numpy
+scikit-learn
+
+# Text Processing
+python-multipart
+pypdf2
+python-docx
+tiktoken
+
+# Frontend-specific
+streamlit
+requests

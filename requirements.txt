@@ -1,0 +1,15 @@
+# Shared dependencies
+python-dotenv
+
+# Backend-specific
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+openai
+pydantic
+
+# Frontend-specific
+streamlit
+requests
+
